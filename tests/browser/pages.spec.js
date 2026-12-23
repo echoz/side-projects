@@ -32,15 +32,18 @@ test('each local page offers a keyboard skip link', async ({ page }) => {
   }
 });
 
-test('index cards show their own release version or construction ribbon', async ({ page }) => {
+test('index cards show their own release, source preview, or construction status', async ({ page }) => {
   await page.goto('/');
   const cards = page.getByRole('article');
-  await expect(cards).toHaveCount(7);
+  await expect(cards).toHaveCount(8);
 
   for (const [name, version] of [['Pitwall', 'v0.1.2'], ['Chio', 'v0.2.2']]) {
     const card = page.getByRole('article', { name, exact: true });
     await expect(card.getByText(version, { exact: true })).toBeVisible();
   }
+
+  const ponsonby = page.getByRole('article', { name: 'Ponsonby', exact: true });
+  await expect(ponsonby.getByText('Source preview', { exact: true })).toBeVisible();
 
   const constructionLabel = { name: 'Under construction', exact: true };
   await expect(page.getByRole('img', constructionLabel)).toHaveCount(5);
@@ -59,10 +62,19 @@ test('index groups software and physical projects separately', async ({ page }) 
   const physical = page.getByRole('region', { name: 'Some assembly required.', exact: true });
   await expect(software).toBeVisible();
   await expect(physical).toBeVisible();
-  await expect(software.getByRole('link')).toHaveCount(4);
+  const softwareCards = software.getByRole('article');
+  await expect(softwareCards).toHaveCount(5);
+  await expect(softwareCards.nth(3)).toHaveAccessibleName('Chio');
+  const ponsonby = softwareCards.nth(4);
+  await expect(ponsonby).toHaveAccessibleName('Ponsonby');
+  await expect(software.getByRole('link')).toHaveCount(5);
   for (const name of ['Explore Pitwall', 'Explore Marquee', 'Explore Blackbox', 'Explore Chio']) {
     await expect(software.getByRole('link', { name, exact: true })).toBeVisible();
   }
+  const ponsonbySource = ponsonby.getByRole('link', { name: 'View Ponsonby source', exact: true });
+  await expect(ponsonbySource).toBeVisible();
+  await expect(ponsonbySource).toHaveAttribute('href', 'https://github.com/Void-Deck/Ponsonby');
+
   await expect(physical.getByRole('link')).toHaveCount(3);
   await expect(physical.getByRole('link', { name: 'Explore Perch', exact: true })).toBeVisible();
   await expect(physical.getByRole('link', { name: 'Explore Toa Payoh Dragon', exact: true })).toHaveAttribute('href', 'https://echoz.github.io/ToaPayohDragon/');

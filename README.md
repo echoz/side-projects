@@ -13,6 +13,7 @@ Metaphysical: software projects.
 | [Marquee](https://echoz.github.io/side-projects/marquee/) | Personal pixel displays for what matters now. |
 | [Blackbox](https://echoz.github.io/side-projects/blackbox/) | Recent daily synchronization, bounded history and a queryable local Garmin archive. |
 | [Chio](https://void-deck.github.io/Chio/) | A Swift toolkit for expressive terminal interfaces. |
+| [Ponsonby](https://github.com/Void-Deck/Ponsonby) | Rust source preview for connecting AI assistants to mail, tasks and appointments, with access chosen by mailbox holders. |
 
 ## Some assembly required.
 
@@ -25,13 +26,14 @@ Physical things.
 | [Headstand](https://echoz.github.io/Headstand/) | A print-in-place travel case for two classic Oral-B Pro CrossAction heads that opens into a draining stand. |
 
 Browse the [project index](https://echoz.github.io/side-projects/).
-Chio is open source; Perch shares its print candidates and editable CAD in its
+Chio is open source. Ponsonby is an AGPL-3.0-only source preview; first-time setup
+and public container images are still pending. Perch shares its print candidates and editable CAD in its
 [public repository](https://github.com/echoz/Perch). Pitwall, Marquee, and Blackbox
 have private source code and public overviews. Toa Payoh Dragon shares its candidate CAD and print files in its
 [public repository](https://github.com/echoz/ToaPayohDragon); physical fit and print success remain untested.
 Headstand shares its print candidate and editable CAD in its
 [public repository](https://github.com/echoz/Headstand); physical fit, hinge movement and latch operation still need a trial.
-Each project's site describes its current capabilities and limits. Demonstrations use synthetic data.
+Each project's site or repository describes its current capabilities and limits. Demonstrations use synthetic data.
 
 ## Preview and publish
 
@@ -44,6 +46,7 @@ Open `http://127.0.0.1:8765/`. Chio, Perch, Toa Payoh Dragon and Headstand link 
 GitHub Pages sites. Perch’s warm, organic project page, print downloads and
 editable CAD live in its public repository; the previous `/perch/` address
 redirects to its own site.
+Ponsonby links directly to its public repository; it has no standalone page here.
 GitHub Actions checks the staged artifact, JavaScript syntax and browser behavior
 before deploying changes on `main`; pull requests validate without deploying.
 

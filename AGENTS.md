@@ -12,8 +12,9 @@ Each project hosted here owns one shallow directory. `index.html` is the project
 `pitwall/`, `marquee/`, and `blackbox/` own their standalone pages. The root
 `styles.css` belongs to the project index; each project owns its own styling.
 Chio's index entry links to its existing public site at `https://void-deck.github.io/Chio/`;
-its source and site are maintained in its own repository. Perch’s full project
-page is hosted at `https://echoz.github.io/Perch/` in its public repository.
+its source and site are maintained in its own repository. Ponsonby's entry links
+directly to `https://github.com/Void-Deck/Ponsonby`; maintain only its index entry here.
+Perch’s full project page is hosted at `https://echoz.github.io/Perch/` in its public repository.
 `perch/index.html` preserves the former address with an accessible static redirect;
 `perch/dock.webp` remains the project-index render. Keep hosted-page links
 relative to support GitHub Pages' project path. Avoid external assets, analytics,
@@ -42,13 +43,13 @@ consumer-facing site roots: the index at `.` and four nested page directories.
 Each owns its source-root `README.md`. The Python scripts and test fixtures support
 this repository's contributor workflow; they are not separately offered tools.
 The page-bound demos expose no public framework component API. Private applications
-and the external Chio, Perch, Toa Payoh Dragon and Headstand implementations are outside this repository's inventory.
+and the external Chio, Ponsonby, Perch, Toa Payoh Dragon and Headstand implementations are outside this repository's inventory.
 
 Present the collection as AI-assisted, deliberately curated personal projects,
 mostly built to scratch an itch. Keep the README a brief introduction, project
 list and publishing guide; put detailed capabilities and limits on the project
 pages. Group the index into Metaphysical (software, "It worked on my machine.") for Pitwall,
-Marquee, Blackbox and Chio, and Physical things ("Some assembly required.") for
+Marquee, Blackbox, Chio and Ponsonby, and Physical things ("Some assembly required.") for
 Perch, Toa Payoh Dragon and Headstand. Use section headings above project headings, and
 preserve each project’s
 card identity and status ribbon. Pitwall capture provenance and refresh
@@ -60,6 +61,13 @@ compositions and lively color; Blackbox uses a flight-recorder theme with indust
 orange, precise labels, records and provenance. The user chose these directions.
 Chio's index card reflects its existing dark-plum terminal theme, with pink type
 and a mint cursor.
+Ponsonby uses a correspondence theme with pale blue paper, navy ink and an envelope
+mark. It is a Rust source preview connecting AI assistants to mail, tasks and
+appointments through MCP, IMAP and CalDAV, with access chosen by mailbox holders.
+Keep its visible ribbon as "Source preview" while first-time setup and public
+container images remain pending. Link to the public repository for current scope
+and AGPL-3.0-only licensing; do not imply an install-ready release or copy private
+deployment details into the listing.
 Perch uses warm cream, sage and coral, soft organic curves, and actual CAD renders
 to reflect its sculpted tabletop dock. Its CAD and candidate print packages are
 public in `echoz/Perch`; link to its own site, CAD and releases rather than
@@ -84,8 +92,9 @@ holds the index asset. Keep the classic Oral-B Pro CrossAction fit target,
 print candidate status and physical verification limits explicit.
 
 Keep the diagonal index-card ribbons current with each project's release status;
-show only the version for a release, and repeating yellow-and-black construction
-stripes for ongoing work. Give construction ribbons an accessible status label
+show only the version for a release, "Source preview" for Ponsonby's public source
+preview, and repeating yellow-and-black construction stripes for other ongoing work.
+Give construction ribbons an accessible status label
 without visible text. Refresh the index stylesheet's version query when its CSS
 changes so returning visitors receive the matching styles.
 Let the subject shape composition, typography and interaction; do not reuse one

@@ -69,6 +69,16 @@ h1 em { color: var(--red); }
 .terminal > span > span { color: #89dac6; }
 .terminal > div { margin-top: 10px; color: #c7b8d2; font-size: 12px; line-height: 1.5; }
 .chio .button { border-radius: 4px; font-family: var(--mono); }
+.ponsonby { --accent: #243f64; background: #e8edf3; color: #243f64; border: 1px solid #9baec5; border-top: 3px solid var(--accent); border-radius: 3px; }
+.ponsonby .eyebrow { color: #425977; }
+.ponsonby h3 { font-family: Georgia, "Times New Roman", serif; font-size: 42px; font-weight: 400; }
+.ponsonby > p:not(.eyebrow), .ponsonby > p.status { color: #344b68; }
+.ponsonby > p.status { border-color: #aebed0; }
+.ponsonby .correspondence { display: flex; align-items: center; justify-content: center; gap: 24px; background: #f6f8fb; border: 1px solid #9baec5; border-block: 3px double #9baec5; }
+.correspondence svg { width: 64px; flex: 0 0 64px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.correspondence div { font: 11px/2 var(--mono); letter-spacing: 1px; }
+.ponsonby .button, .ponsonby .project-ribbon span { color: #f6f8fb; }
+.ponsonby .button { font-family: var(--mono); }
 .perch { --accent: #6c473d; background: #f5ecdf; color: #343e35; border: 1px solid #d6d7c6; border-radius: 36px 36px 20px 36px; }
 .perch .eyebrow { color: #61594e; }
 .perch h3 { font-family: ui-rounded, "Arial Rounded MT Bold", Arial, sans-serif; font-size: 42px; letter-spacing: -2px; }
