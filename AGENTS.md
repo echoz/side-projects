@@ -13,7 +13,8 @@ Each project hosted here owns one shallow directory. `index.html` is the project
 `styles.css` belongs to the project index; each project owns its own styling.
 Chio's index entry links to its existing public site at `https://void-deck.github.io/Chio/`;
 its source and site are maintained in its own repository. Ponsonby's entry links
-directly to `https://github.com/Void-Deck/Ponsonby`; maintain only its index entry here.
+to `https://void-deck.github.io/Ponsonby/`; its site and source are maintained in
+`https://github.com/Void-Deck/Ponsonby`. Maintain only its index entry here.
 Perch’s full project page is hosted at `https://echoz.github.io/Perch/` in its public repository.
 `perch/index.html` preserves the former address with an accessible static redirect;
 `perch/dock.webp` remains the project-index render. Keep hosted-page links
@@ -64,9 +65,10 @@ and a mint cursor.
 Ponsonby uses a correspondence theme with pale blue paper, navy ink and an envelope
 mark. It is a Rust source preview connecting AI assistants to mail, tasks and
 appointments through MCP, IMAP and CalDAV, with access chosen by mailbox holders.
-Keep its visible ribbon as "Source preview" while first-time setup and public
-container images remain pending. Link to the public repository for current scope
-and AGPL-3.0-only licensing; do not imply an install-ready release or copy private
+Keep its visible ribbon as "Source preview" while first-time setup remains pending.
+A public Linux AMD64 preview image is available; downloading it does not establish
+first-time setup readiness. Link to its public site for current scope and
+AGPL-3.0-only licensing; do not imply an install-ready release or copy private
 deployment details into the listing.
 Perch uses warm cream, sage and coral, soft organic curves, and actual CAD renders
 to reflect its sculpted tabletop dock. Its CAD and candidate print packages are

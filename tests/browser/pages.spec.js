@@ -71,9 +71,9 @@ test('index groups software and physical projects separately', async ({ page }) 
   for (const name of ['Explore Pitwall', 'Explore Marquee', 'Explore Blackbox', 'Explore Chio']) {
     await expect(software.getByRole('link', { name, exact: true })).toBeVisible();
   }
-  const ponsonbySource = ponsonby.getByRole('link', { name: 'View Ponsonby source', exact: true });
-  await expect(ponsonbySource).toBeVisible();
-  await expect(ponsonbySource).toHaveAttribute('href', 'https://github.com/Void-Deck/Ponsonby');
+  const ponsonbyLink = ponsonby.getByRole('link', { name: 'Explore Ponsonby', exact: true });
+  await expect(ponsonbyLink).toBeVisible();
+  await expect(ponsonbyLink).toHaveAttribute('href', 'https://void-deck.github.io/Ponsonby/');
 
   await expect(physical.getByRole('link')).toHaveCount(3);
   await expect(physical.getByRole('link', { name: 'Explore Perch', exact: true })).toBeVisible();
