@@ -3,6 +3,39 @@
 Detailed evidence and refresh guidance for the public Pitwall page.
 Paths below are relative to the repository root.
 
+## Map redraw — Chio 0.4.0 candidate recordings
+
+Captured December 25, 2026 local time on macOS from the actual native daemon and
+Chio TUI, with disposable synthetic telemetry. The build is the Chio 0.4.0 and
+SwiftTUI 0.27.0 upgrade candidate at private revision
+`4b1d316ce07696b42780ff0c9df85f294f36003b`. That upgrade is under review; it is
+not a merged release. Both SVG/text pairs show 110 × 48 terminal cells in true colour.
+
+The pair records one Live pan with OpenFreeMap street tiles at the synthetic
+Singapore point. In `tui-map-redraw-loading`, the header reads `Exploring` and the
+status line reads `Loading basemap · showing previous coverage`. The map cells
+match the drawing before the pan; the capture check asserts this. In
+`tui-map-redraw-ready`, the map shows the panned view and the status reads
+`Basemap ready`. The check also asserts that the map cells changed.
+
+The loading frame lasts well under a second, so the capture uses a short
+driver around the repository's synthetic map fixture and its cell exporter. It
+accepts only a complete, quiet frame and writes files only after a clean
+terminal exit. The documented online map capture was also rerun on the same build.
+Its Live and Replay frames match the published `tui-map-live` and `tui-map-replay`
+pairs, apart from source timestamps and ages. Those files are unchanged.
+
+These stills do not show the first-load `Preparing map…` placeholder. They do not
+establish release, deployment, Linux rendering or physical-watch behaviour. Tile
+credits stay inside the captured terminal; the web page makes no map requests.
+
+| Asset | SHA-256 |
+| --- | --- |
+| `pitwall/tui-map-redraw-loading.svg` | `06beeda6141248a9d1ebdca4a3405e619dd12ba7cb3024b90e8b012cda29536a` |
+| `pitwall/tui-map-redraw-loading.txt` | `61e46e4fc8f1f60448a3af41504c87474f4e2f7fad1cdc9b2a23103360561b55` |
+| `pitwall/tui-map-redraw-ready.svg` | `105c12950b39aacc136b81ef3a441cd55e5f55db0e84f9b1716b8fab27fbfc9e` |
+| `pitwall/tui-map-redraw-ready.txt` | `7ada5918c8f2d26ec1b56a00411b912305b8ebed944b7a38c4c449bd022b8cd4` |
+
 ## Outdoor layouts — candidate recordings
 
 Captured October 26, 2026 local time from the actual native macOS daemon and
