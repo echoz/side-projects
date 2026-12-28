@@ -1,0 +1,47 @@
+
+ PITWALL / LIVE · Cycling (auto) · SIMULATOR / synthetic · Exploring
+ 1.29000, 103.85000 · GPS quality code 4 · src 2026-12-25T18:24:33Z
+ ⠢⡀                   ⢀⠎                 ⡰⠁               ⢠⠋                                       ⢠⠃ ⢠⠃
+  ⠈⠑⢄⡀               ⢀⠎                 ⡰⠁               ⡰⠁                                        ⡎  ⡎
+     ⠈⠢⢄            ⢠⠃                 ⡰⠁               ⡰⠁                                        ⡸  ⡸
+        ⠑⠢⡀        ⡰⠁                 ⡰⠁               ⡔⠁                                        ⢠⠃ ⢠⠃  ⢀⡀
+          ⠈⠑⢄⡀    ⡔⠁                ⢀⡜                ⡜                                          ⡜  ⡎  ⢀⡾⠁
+             ⠈⠢⢄⢀⠜                 ⢠⠊               ⢀⠜                                          ⢰⠁ ⢰⠁  ⣜⡇
+               ⢠⠛⠤⡀               ⢠⠃               ⢀⠎                                           ⡎  ⡎
+              ⡰⡠⠤⡀⠈⠢⡀            ⡰⠁               ⢀⠎                                           ⢰⠁ ⢰⠁
+             ⡰⠁⠣⠥⠃ Selected observation          ⢠⠃                                            ⡜  ⡎
+           ⢀⠎          ⠉⠢⣀     ⡜                ⢠⠃                                            ⢀⠇ ⢠⠃
+          ⢀⠎              ⠑⢄⡀⢀⠎                ⡰⠁                                             ⢸  ⢸
+ ⠢⢄      ⢠⠃                 ⠘⠭⣀               ⡰⠁                                              ⡇  ⡇
+  ⠈⠒⠤⣀  ⡔⠁                     ⠑⢄⡀           ⡰⠁                                              ⢸  ⢰⠁
+ ⠦⣀  ⢈⠕⢹                         ⠘⠤⡀        ⡜⠁                                               ⡇  ⡎
+   ⠑⢢⣃⢠⠃                           ⠈⠑⠢⣀⡀ ⢀⠔⡝                                                ⢰⠁ ⢠⠃
+   ⡠⠃⡰⠉⠢⢄⡀                             ⠉⠫⣁⡼                                                 ⡸  ⡸
+ › OpenFreeMap · OpenMapTiles · © OpenStreetMap contributors
+ ODbL · https://openfreemap.org
+ ╭──────────────────────────────────╮ ╭─────────────────────────────────╮ ╭─────────────────────────────────╮
+ │ SPEED                            │ │ POWER                           │ │ CADENCE                         │
+ │ 30.6 km/h                        │ │ 246 W                           │ │ 86 rpm                          │
+ │ ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱ │ │ ▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱ │ │ ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱ │
+ │ Scale 0–60 km/h                  │ │ Scale 0–600 W                   │ │ Scale 0–180 rpm                 │
+ │ Src avg 10.1 · max 16.9 km/h     │ │ Src avg 223 · max 399 W         │ │ Src avg 84 · max 96 rpm         │
+ │                                  │ │                                 │ │                                 │
+ │                                  │ │                                 │ │                                 │
+ ╰──────────────────────────────────╯ ╰─────────────────────────────────╯ ╰─────────────────────────────────╯
+
+ ╭──────────────────────────────────╮ ╭─────────────────────────────────╮ ╭─────────────────────────────────╮
+ │ HEART RATE                       │ │ ACTIVE TIME                     │ │ DISTANCE                        │
+ │ 145 bpm                          │ │  _   _                          │ │  _     _   _                    │
+ │ ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱ │ │  _|  _| .   | |_|               │ │ |_     _| | |                   │
+ │ Zones 90–190 bpm                 │ │  _| |_  .   |   |               │ │ |_| . |_  |_|                   │
+ │ Src avg 139 · max 172 bpm        │ │ 32:14                           │ │ 6.20 km                         │
+ │                                  │ │ Observed timer                  │ │ Observed distance               │
+ │                                  │ │                                 │ │                                 │
+ ╰──────────────────────────────────╯ ╰─────────────────────────────────╯ ╰─────────────────────────────────╯
+ Free run
+ No plan selected
+ Interpretation connected · Source 61 s (clock unverified) · interpretation 2 s · lag 0 inputs
+ OpenFreeMap online · Basemap ready
+ Timer: On (observed)
+ Last reported · ▰ 72% battery · ↑ 4 queued · 2 dropped / 0 rejected · d details
+ ↑↓←→ pan ± zoom · c follow e retry · i instruments s schedule · 1–6 context v layout d info m menu q quit

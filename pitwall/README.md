@@ -39,6 +39,8 @@ Walking and Hiking are implemented on main with distinct movement-first and
 terrain-first compositions. Their captures retain candidate provenance.
 Paddling is next; later activity layouts will follow their available
 measurements rather than reuse one fixed arrangement.
+A map redraw pair, recorded from the Chio 0.4.0 upgrade candidate, shows the
+map keeping its last drawing while tiles load. That upgrade is now merged.
 Wide terminal recordings scroll within labeled,
 keyboard-accessible regions; they are not an interactive web terminal.
 
