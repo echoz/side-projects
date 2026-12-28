@@ -8,8 +8,8 @@ Paths below are relative to the repository root.
 Captured December 25, 2026 local time on macOS from the actual native daemon and
 Chio TUI, with disposable synthetic telemetry. The build is the Chio 0.4.0 and
 SwiftTUI 0.27.0 upgrade candidate at private revision
-`4b1d316ce07696b42780ff0c9df85f294f36003b`. That upgrade is under review; it is
-not a merged release. Both SVG/text pairs show 110 × 48 terminal cells in true colour.
+`4b1d316ce07696b42780ff0c9df85f294f36003b`. The upgrade has since
+merged; a release that includes it remains pending. Both SVG/text pairs show 110 × 48 terminal cells in true colour.
 
 The pair records one Live pan with OpenFreeMap street tiles at the synthetic
 Singapore point. In `tui-map-redraw-loading`, the header reads `Exploring` and the
