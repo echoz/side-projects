@@ -62,14 +62,12 @@ compositions and lively color; Blackbox uses a flight-recorder theme with indust
 orange, precise labels, records and provenance. The user chose these directions.
 Chio's index card reflects its existing dark-plum terminal theme, with pink type
 and a mint cursor.
-Ponsonby uses a correspondence theme with pale blue paper, navy ink and an envelope
-mark. It is a Rust source preview connecting AI assistants to mail, tasks and
-appointments through MCP, IMAP and CalDAV, with access chosen by mailbox holders.
-Keep its visible ribbon as "Source preview" while first-time setup remains pending.
-A public Linux AMD64 preview image is available; downloading it does not establish
-first-time setup readiness. Link to its public site for current scope and
-AGPL-3.0-only licensing; do not imply an install-ready release or copy private
-deployment details into the listing.
+Ponsonby uses the public site's cream paper, green ink, orange airmail stripes
+and swallow carrying a letter over a coastal stamp. Its Rust MCP server connects
+AI assistants to Mailcow and SOGo. Each mailbox owner chooses permissions and
+can create or reuse Ponsonby Drafts when connecting. Check its public releases
+for the version ribbon. Link to the public site for setup and keep private
+deployment details out of the listing.
 Perch uses warm cream, sage and coral, soft organic curves, and actual CAD renders
 to reflect its sculpted tabletop dock. Its CAD and candidate print packages are
 public in `echoz/Perch`; link to its own site, CAD and releases rather than
@@ -94,8 +92,8 @@ holds the index asset. Keep the classic Oral-B Pro CrossAction fit target,
 print candidate status and physical verification limits explicit.
 
 Keep the diagonal index-card ribbons current with each project's release status;
-show only the version for a release, "Source preview" for Ponsonby's public source
-preview, and repeating yellow-and-black construction stripes for other ongoing work.
+show only the version for a release and repeating yellow-and-black construction
+stripes for ongoing work.
 Give construction ribbons an accessible status label
 without visible text. Refresh the index stylesheet's version query when its CSS
 changes so returning visitors receive the matching styles.

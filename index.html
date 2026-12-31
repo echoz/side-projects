@@ -7,7 +7,7 @@
   <meta name="description" content="Pitwall, Marquee, Blackbox, Chio, Ponsonby, Perch, Toa Payoh Dragon and Headstand: AI-assisted, deliberately curated personal projects, mostly built to scratch an itch.">
   <title>Side projects</title>
   <link rel="icon" href="./pitwall/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=994b516e5217">
+  <link rel="stylesheet" href="./styles.css?v=f2832b4583ec">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -15,7 +15,7 @@
   <main id="main">
     <section class="intro" aria-labelledby="projects-title">
       <div><p class="eyebrow">Independent projects</p><h1 id="projects-title">Ideas.<br>In <em>motion.</em></h1></div>
-      <div class="intro-copy"><p>Personal projects, mostly built to scratch an itch. AI-assisted and deliberately curated, with care put into design, implementation, and verification.</p><p class="quiet">Chio is open source. Ponsonby is a public source preview. Perch, Toa Payoh Dragon and Headstand share print candidates and editable CAD. Pitwall, Marquee and Blackbox have private source code and public overviews.<br>Demonstrations use synthetic data.</p></div>
+      <div class="intro-copy"><p>Personal projects, mostly built to scratch an itch. AI-assisted and deliberately curated, with care put into design, implementation, and verification.</p><p class="quiet">Chio and Ponsonby are open source. Perch, Toa Payoh Dragon and Headstand share print candidates and editable CAD. Pitwall, Marquee and Blackbox have private source code and public overviews.<br>Demonstrations use synthetic data.</p></div>
     </section>
     <section class="project-section" aria-labelledby="software-title">
       <header class="section-heading"><p class="eyebrow">Metaphysical</p><h2 id="software-title">It worked on my machine.</h2></header>
@@ -53,11 +53,68 @@
           <a class="button" href="https://void-deck.github.io/Chio/">Explore Chio</a>
         </article>
         <article class="project-card ponsonby" aria-labelledby="ponsonby-title">
-          <div class="project-ribbon"><span>Source preview</span></div>
-          <p class="eyebrow">05 / Mailbox access controls</p>
-          <div class="project-mark correspondence" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="3" y="13" width="58" height="38" rx="2"/><path d="M4 15L32 36L60 15M4 50L23 32M60 50L41 32"/></svg><div>MAIL<br>TASKS<br>APPOINTMENTS</div></div>
-          <h3 id="ponsonby-title">Ponsonby</h3><p>Connect AI assistants to mail, tasks and appointments through MCP, IMAP and CalDAV. Mailbox holders choose which tools and fields to share.</p>
-          <p class="status">Rust source preview · AGPL-3.0-only. A public Linux AMD64 preview image is available. First-time setup remains pending.</p>
+          <div class="project-ribbon"><span>v0.3.1</span></div>
+          <p class="eyebrow">05 / Mailcow MCP</p>
+          <div class="project-mark correspondence" aria-hidden="true">
+            <span>Your inbox,<br><em>meet your AI.</em></span>
+            <svg viewBox="0 0 300 258" fill="#103e38">
+              <defs>
+                <pattern id="ponsonby-waves" width="32" height="7" patternUnits="userSpaceOnUse">
+                  <path d="M0 2h21m3 0h8M6 5h20" stroke="#ffefd1" stroke-width=".7"/>
+                </pattern>
+              </defs>
+              <g transform="rotate(7 150 129)">
+                <rect x="52" y="16" width="196" height="226" fill="#fff9e8" stroke="#fff9e8" stroke-width="8" stroke-dasharray="5 4"/>
+                <rect x="60" y="24" width="180" height="210" fill="#b3d9c9" stroke="#103e38" stroke-width="2"/>
+                <circle cx="181" cy="91" r="44" fill="#ed532e"/>
+                <path d="M61 91q11-28 33-18q18-26 37 3l14 6-84 15zm178 9q-18-6-26 9q-14-4-32 16l58-8z" fill="#fff5d5"/>
+                <path d="M61 157l39-13 22 8 41-18 37 13 39-20v49H61Z" fill="#729f89"/>
+                <path d="M61 159l45-8 16 6 32-10 48 10 37-14v48H61Z" fill="#336f65"/>
+                <path d="M61 165h178v39H61Z" fill="#267b74"/>
+                <path d="M61 165h178v39H61Z" fill="url(#ponsonby-waves)"/>
+                <path d="M162 165h38l-20 5 10 3-24 6 7-6-21-3z" fill="#f9e3a7"/>
+                <g fill="#fff5d5" stroke="#103e38" stroke-width="1.4">
+                  <path d="M201 178l5-40h7l6 40zm4-43v-7h9v7zM187 178v-13l7-5 7 5v13z"/>
+                  <path d="M201 128l8-7 9 7zm1 7h15l-4 5h-7zm-17 31 9-9 9 9z" fill="#ed532e"/>
+                  <path d="M205 146h9l1 7h-11zm-2 14h13l1 7h-15z" fill="#ed532e" stroke="none"/>
+                </g>
+                <path d="M60 186l25-15 26 7 26 16 24 2 32-20 29-3 18-10v71H60Z"/>
+                <path d="M61 192l25-15 23 8 14 12m43 2 30-18 28-4 15-9" fill="none" stroke="#fef4d7"/>
+                <g font-family="Georgia, serif">
+                  <text x="70" y="52" font-size="25" text-decoration="underline">P</text>
+                  <text x="150" y="222" fill="#fff2cd" text-anchor="middle" font-size="14" letter-spacing="3">PONSONBY</text>
+                </g>
+              </g>
+              <g stroke="#fff7dc" stroke-width="3" stroke-linejoin="round">
+                <path d="M144 110Q79 50 12 47q43 18 66 55l-11-3q31 28 57 29zm-7-1q-14-18-16-63 16 28 52 47z"/>
+                <path d="M33 53q49 21 68 57l23 9Q94 75 33 53m38 27 24 26-11-2 20 10Z" fill="#548878" stroke="none"/>
+                <path d="M182 99q-9-29-39-12l-21 23q-35 27-61 27l-47-2 44 9-48 39 82-38q39-3 72-36l18-10Z"/>
+              </g>
+              <path d="M68 144q51-6 88-46l12 8q-35 33-70 37Z" fill="#fff7dc"/>
+              <path d="M144 107q12-15 37-8l-20 17Z" fill="#ed532e"/>
+              <circle cx="166" cy="93" r="3" fill="#fff7dc"/><circle cx="167" cy="93" r="1.5"/>
+              <path d="M177 96l18 3-19 4Z"/>
+              <g transform="translate(186 101) rotate(13) scale(.85)" stroke="#103e38" stroke-width="2">
+                <rect width="45" height="30" fill="#fff8de"/>
+                <path d="M0 30l17-15m11 0 17 15M0 0l22.5 19L45 0" fill="none"/>
+                <circle cx="22.5" cy="19" r="3" fill="#ed532e" stroke="none"/>
+              </g>
+              <g transform="rotate(-13 258 188)" fill="none" stroke="#143c33" stroke-width="1.6">
+                <circle cx="258" cy="188" r="30"/><circle cx="258" cy="188" r="26"/>
+                <path d="M234 179h48m-48 18h48m-55-14q-12-6-23 0t-23 0t-23 0m69 6q-12-6-23 0t-23 0t-23 0m69 6q-12-6-23 0t-23 0t-23 0"/>
+                <text x="258" y="192" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="2" fill="#143c33" stroke="none">MCP</text>
+              </g>
+            </svg>
+          </div>
+          <h3 id="ponsonby-title">
+            <svg viewBox="0 0 40 28" aria-hidden="true">
+              <rect width="40" height="28" rx="4" fill="#ee5a32"/>
+              <path d="M1 2l19 15L39 2M1 26l13-13m12 0 13 13" fill="none" stroke="#faf7ed" stroke-width="2"/>
+            </svg>
+            Ponsonby
+          </h3>
+          <p>Connect your AI assistant to Mailcow. Search mail, draft replies and manage tasks and appointments in SOGo.</p>
+          <p class="status">Each mailbox owner chooses what the assistant can read or change. They can create or reuse Ponsonby Drafts when connecting.</p>
           <a class="button" href="https://void-deck.github.io/Ponsonby/">Explore Ponsonby</a>
         </article>
       </div>
