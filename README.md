@@ -13,7 +13,7 @@ Metaphysical: software projects.
 | [Marquee](https://echoz.github.io/side-projects/marquee/) | Personal pixel displays for what matters now. |
 | [Blackbox](https://echoz.github.io/side-projects/blackbox/) | Recent daily synchronization, bounded history and a queryable local Garmin archive. |
 | [Chio](https://void-deck.github.io/Chio/) | A Swift toolkit for expressive terminal interfaces. |
-| [Ponsonby](https://void-deck.github.io/Ponsonby/) | Rust source preview for connecting AI assistants to mail, tasks and appointments, with access chosen by mailbox holders. |
+| [Ponsonby](https://void-deck.github.io/Ponsonby/) | Connect an AI assistant to Mailcow and SOGo with permissions chosen by each mailbox owner. |
 
 ## Some assembly required.
 
@@ -26,8 +26,8 @@ Physical things.
 | [Headstand](https://echoz.github.io/Headstand/) | A print-in-place travel case for two classic Oral-B Pro CrossAction heads that opens into a draining stand. |
 
 Browse the [project index](https://echoz.github.io/side-projects/).
-Chio is open source. Ponsonby is an AGPL-3.0-only source preview with a public
-Linux AMD64 preview image; first-time setup remains pending. Perch shares its print candidates and editable CAD in its
+Chio and Ponsonby are open source. Ponsonby's Rust server uses AGPL-3.0-only.
+Perch shares its print candidates and editable CAD in its
 [public repository](https://github.com/echoz/Perch). Pitwall, Marquee, and Blackbox
 have private source code and public overviews. Toa Payoh Dragon shares its candidate CAD and print files in its
 [public repository](https://github.com/echoz/ToaPayohDragon); physical fit and print success remain untested.

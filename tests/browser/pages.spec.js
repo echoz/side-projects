@@ -32,18 +32,18 @@ test('each local page offers a keyboard skip link', async ({ page }) => {
   }
 });
 
-test('index cards show their own release, source preview, or construction status', async ({ page }) => {
+test('index cards show their own release or construction status', async ({ page }) => {
   await page.goto('/');
   const cards = page.getByRole('article');
   await expect(cards).toHaveCount(8);
 
-  for (const [name, version] of [['Pitwall', 'v0.1.2'], ['Chio', 'v0.2.2']]) {
+  for (const [name, version] of [['Pitwall', 'v0.1.2'], ['Chio', 'v0.2.2'], ['Ponsonby', 'v0.3.1']]) {
     const card = page.getByRole('article', { name, exact: true });
     await expect(card.getByText(version, { exact: true })).toBeVisible();
   }
 
   const ponsonby = page.getByRole('article', { name: 'Ponsonby', exact: true });
-  await expect(ponsonby.getByText('Source preview', { exact: true })).toBeVisible();
+  await expect(ponsonby.getByText('Source preview', { exact: true })).toBeHidden();
 
   const constructionLabel = { name: 'Under construction', exact: true };
   await expect(page.getByRole('img', constructionLabel)).toHaveCount(5);
